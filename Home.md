@@ -411,7 +411,23 @@ perPage | Int | 페이지 당 결과 수 | O
 </details>
 
 
-<br> 
+ <details>
+     <summary>
+        유스케이스 다이어그램 및 요구사항 분석
+     </summary>
+
+[유스케이스 다이어그램.pdf](https://github.com/choichanhyeok/---/files/13049743/default.pdf)
+
+[유스케이스 다이어그램 (기사님).pdf](https://github.com/choichanhyeok/---/files/13049744/default.pdf)
+
+[카카오 택시 시나리오 분석 (기사님).pdf](https://github.com/choichanhyeok/---/files/13049745/default.pdf)
+
+[카카오 택시 시나리오 분석 (탑승객).pdf](https://github.com/choichanhyeok/---/files/13049746/default.pdf)
+
+
+ </details>
+
+
 
 ### 2. TDD ..## 
 
